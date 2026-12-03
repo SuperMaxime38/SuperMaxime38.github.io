@@ -3,36 +3,11 @@ function desc_child_handler(){ // declare a function that updates the state
   desc_child_clicked = true;
 }
 
-// var ampliio_desc_child = document.getElementById('ampliio_desc_child');
-// ampliio_desc_child.addEventListener('click', desc_child_handler);
-
-var chatbtp_desc_child = document.getElementById('chatbtp_desc_child');
-chatbtp_desc_child.addEventListener('click', desc_child_handler);
-
-var s1_04_desc_child = document.getElementById('s1_04_desc_child');
-s1_04_desc_child.addEventListener('click', desc_child_handler);
-
-var vm_desc_child = document.getElementById('vm_desc_child');
-vm_desc_child.addEventListener('click', desc_child_handler);
-
-var r2_12_desc_child = document.getElementById('r2-12_desc_child');
-r2_12_desc_child.addEventListener('click', desc_child_handler);
-
-var youtoube_desc_child = document.getElementById('youtoube_desc_child');
-youtoube_desc_child.addEventListener('click', desc_child_handler);
-
-var a_mazing_game_desc_child = document.getElementById('a_mazing_game_desc_child');
-a_mazing_game_desc_child.addEventListener('click', desc_child_handler);
-
-var video_to_ascii_desc_child = document.getElementById('video_to_ascii_desc_child');
-video_to_ascii_desc_child.addEventListener('click', desc_child_handler);
-
-var mctdl_desc_child = document.getElementById('mctdl_desc_child');
-mctdl_desc_child.addEventListener('click', desc_child_handler);
-
-var discord_bot_desc_child = document.getElementById('discord_bot_desc_child');
-discord_bot_desc_child.addEventListener('click', desc_child_handler);
-
+var desc_children = document.getElementsByClassName('desc_child');
+console.log( desc_children);
+for(var i = 0; i < desc_children.length; i++) {
+    desc_children[i].addEventListener('click', desc_child_handler);
+}
 
 
 // LOGIN POPUP
@@ -64,6 +39,6 @@ function hide() {
 // Escpace key close desc popup
 window.addEventListener("keydown", function (evt) {
 
-    if (isDescOpen && evt.keyCode == 27) hide();
+    if (isDescOpen && evt.keyCode == 27) hide(); // 27 is espace :)
 }
 );
