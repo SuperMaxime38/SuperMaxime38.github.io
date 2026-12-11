@@ -1,11 +1,13 @@
 :root {
     --nav-bg: rgb(0, 119, 200);
     --nav-bg-hover: rgb(44, 140, 204);
+    --nav-pres: rgb(154, 198, 231);
     --bg: rgb(238, 245, 247);
     --grad1: #aef7ff;
     --gradMiddle: #eafffd;
     --grad2: #d8f1ff;
     --article-bg: #383838;
+    --titlesColors: white;
 }
 
 body {
@@ -73,7 +75,7 @@ h3 {
     font-size: clamp(1.1rem, 1.1vw + 0.1rem, 2.8rem);
     margin: 5px;
 
-    color: white;
+    color: var(--titlesColors);
 }
 
 h4 {
@@ -81,7 +83,7 @@ h4 {
     background-color: var(--article-bg);
     padding: 0.95em 0px;
     margin: 0;
-    color: white;
+    color: var(--titlesColors);
 }
 
 li {
@@ -105,7 +107,13 @@ p {
     /* border: 1px solid blue;*/
     width: fit-content;
     margin: 10px auto;
+    /*background-color: var(--nav-pres);*/
     /* add bg img */
+}
+
+#pres-desc {
+    background-color: var(--article-bg);
+    color: var(--titlesColors);
 }
 
 .presentation ul {
@@ -188,7 +196,7 @@ section article button img {
 section article button div {
     width: 80%;
     text-align: left;
-    color:white;
+    color:var(--titlesColors);
 }
 
 section article button div p {
